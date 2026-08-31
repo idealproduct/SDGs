@@ -1,0 +1,31 @@
+{
+  "itemGroup.sdgs": "SDGs",
+  "block.sdgs.example_block": "Example Block",
+  "item.sdgs.example_item": "Example Item",
+  "item.sdgs.sdg1": "No Poverty",
+    "item.sdgs.sdg2": "Zero Hunger",
+    "item.sdgs.sdg3": "Good Health and Well-being",
+    "item.sdgs.sdg4": "Quality Education",
+    "item.sdgs.sdg5": "Gender Equality",
+    "item.sdgs.sdg6": "Clean Water and Sanitation",
+    "item.sdgs.sdg7": "Affordable and Clean Energy",
+    "item.sdgs.sdg8": "Decent Work and Economic Growth",
+    "item.sdgs.sdg9": "Industry, Innovation and Infrastructure",
+    "item.sdgs.sdg10": "Reduced Inequality",
+    "item.sdgs.sdg11": "Sustainable Cities and Communities",
+    "item.sdgs.sdg12": "Responsible Consumption and Production",
+    "item.sdgs.sdg13": "Climate Action",
+    "item.sdgs.sdg14": "Life Below Water",
+    "item.sdgs.sdg15": "Life on Land",
+    "item.sdgs.sdg16": "Peace, Justice and Strong Institutions",
+    "item.sdgs.sdg17": "Partnerships for the Goals",
+
+  "item.sdgs.armor_remover": "Armor Remover",
+  "item.sdgs.suicide_tool": "Life Restart Tool",
+
+  "message.suicide0": " 被阿嬤罵死了",
+  "message.suicide1": " 忘記上廁所鱉死了",
+  "message.suicide2": " 被你笑死了",
+  "message.suicide3": " 想不開了",
+  "message.suicide4": " 被太陽嚇死了"
+}

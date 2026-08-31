@@ -1,0 +1,30 @@
+{
+  "itemGroup.sdgs": "SDGs",
+
+  "item.sdgs.sdg1": "無貧窮",
+  "item.sdgs.sdg2": "零飢餓",
+  "item.sdgs.sdg3": "良好健康與福祉",
+  "item.sdgs.sdg4": "優質教育",
+  "item.sdgs.sdg5": "性別平等",
+  "item.sdgs.sdg6": "清潔飲水與衛生設施",
+  "item.sdgs.sdg7": "可負擔的清潔能源",
+  "item.sdgs.sdg8": "體面工作與經濟增長",
+  "item.sdgs.sdg9": "產業、創新與基礎設施",
+  "item.sdgs.sdg10": "減少不平等",
+  "item.sdgs.sdg11": "可持續城市與社區",
+  "item.sdgs.sdg12": "負責任的消費與生產",
+  "item.sdgs.sdg13": "氣候行動",
+  "item.sdgs.sdg14": "水下生物",
+  "item.sdgs.sdg15": "陸地生物",
+  "item.sdgs.sdg16": "和平、正義與強大機構",
+  "item.sdgs.sdg17": "促進目標實現的夥伴關係",
+
+  "item.sdgs.armor_remover": "盔甲移除器",
+  "item.sdgs.suicide_tool": "人生重來器",
+
+  "message.suicide0": " 被阿嬤罵死了",
+  "message.suicide1": " 忘記上廁所鱉死了",
+  "message.suicide2": " 被你笑死了",
+  "message.suicide3": " 想不開了",
+  "message.suicide4": " 被太陽嚇死了"
+}
